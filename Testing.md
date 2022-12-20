@@ -36,7 +36,7 @@ Se ha utilizado como criterio de cobertura each use (aunque en algunos casos hem
 # Test fallados y Soluciones
 Para arreglar los errores y fallos del test modificaremos ciertas instrucciones de la clase Triangulo.java
 
-
+## ComprobarInt
 Los tests han sido principalmente tests que incluían números long, strings y esto es debido a que en el método ComprobarInt, controlabamos la excepción, pero en vez de lanzar la excepción haciamos un print con un mensaje de error, pero el programa continua con su ejecución.
 En el método ComprobarInt, cambiaremos la forma en la que se captura la excepción NumberFormatException y por tanto el programa pasa de este estado:
 ~~~~
@@ -74,6 +74,7 @@ Finalmente queda así:
 	}
 ~~~~
 
+## TipoAngulos y TipoLados
 Otro de los errores es que en el constructor no definíamos los parámetros tipoAngulos y tipoLados, por tanto al hacer un get obteníamos errores, por tanto lo inicializaremos en el constructor, pasando de:
 ~~~~
 private segunAngulos tipoAngulos;
