@@ -1,18 +1,19 @@
-[Resultados iniciales]()  
-[Resultados tras aplicar cambios]()
+Resultados iniciales: [Testing V.0.1.0](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/Testing/Testing_P2%20V.0.1.0)  
+Resultados tras aplicar cambios: [Testing V.0.2.0](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/Testing/Testing_P2%20V.0.2.0)
 # Resultados Surefire
 ## Inicialmente
-![image](https://user-images.githubusercontent.com/92224831/208717181-2c824e27-1695-4c12-81c6-7a66c02685f4.png)
-
+![image](https://user-images.githubusercontent.com/92224831/208721009-8fb6afa6-69bc-4dec-b331-4aa6b8acb47f.png)
 
 ## Tras aplicar cambios
-![image](https://user-images.githubusercontent.com/92224831/208717267-2e92802b-4506-4ff8-a256-05834f900bca.png)
+![image](https://user-images.githubusercontent.com/92224831/208721214-92776e3b-83b0-4b68-bfdd-8f3f09f23e7d.png)
+
+
 
 
 # Resultados Jacoco
 ## Inicialmente
-![image](https://user-images.githubusercontent.com/92224831/208717309-d949c710-1da6-4969-b8a7-2ef95b4187f6.png)
+![image](https://user-images.githubusercontent.com/92224831/208721068-27f93a67-bb4d-4688-9868-3931a7cad66e.png)
 
 
 ## Tras aplicar cambios
-![image](https://user-images.githubusercontent.com/92224831/208717358-2bb33e20-885c-4bb4-a031-e5602e5747d3.png)
+![image](https://user-images.githubusercontent.com/92224831/208721277-681aad65-3583-4e85-b023-d4375c5c7e4e.png)
