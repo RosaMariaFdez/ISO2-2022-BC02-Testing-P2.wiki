@@ -68,7 +68,7 @@ Finalmente queda así:
 		}
 
 		if (resultado < 0)
-			throw new numNegativo("El n�mero no puede ser negativo");
+			throw new numNegativo("El número no puede ser negativo");
 
 		return resultado;
 	}
