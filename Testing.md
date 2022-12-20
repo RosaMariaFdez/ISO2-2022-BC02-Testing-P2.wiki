@@ -21,5 +21,4 @@ Para la selección de casos de Prueba nos hemos basado en la realización compar
 
 # Test fallados
 
-
 # Soluciones
