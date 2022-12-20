@@ -1,5 +1,5 @@
 # Seleccion de casos de Prueba
-Para la selección de casos de Prueba nos hemos basado en la realización compartida que hemos hecho para el trabajo de teoría, por tanto hemos realizado diferentes tablas para los métodos que aceptaban parámetros de entrada con clases de equivalencia, Valores límite y conjetura de errores que hemos considerado que podrían dar error. 
+Para la selección de casos de Prueba nos hemos basado en la realización compartida que hemos hecho para el trabajo de teoría, por tanto hemos realizado diferentes tablas para los métodos que aceptaban parámetros de entrada con clases de equivalencia, Valores límite y conjetura de errores que hemos considerado que podrían dar error.  
 Para la cobertura con los valores de prueba se ha utilizado como criterio de cobertura each use (aunque en algunos casos hemos tenido que utilizar más ejemplos de los necesarios para poder llegar a la cobertura requerida en la especificación)
 
 ## Método Set
