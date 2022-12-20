@@ -37,7 +37,7 @@ Para la cobertura con los valores de prueba se ha utilizado como criterio de cob
 Para arreglar los errores y fallos del test modificaremos ciertas instrucciones de la clase Triangulo.java
 
 
-Los tests han sido principalmente tests que incluían números long, strings y esto es debido a que en el método ComprobarInt, controlabamos la excepción, pero en vez de lanzar la excepción haciamos un print con un mensaje de error, pero el programa continua con su ejecución (más adelante explicaremos la solución
+Los tests han sido principalmente tests que incluían números long, strings y esto es debido a que en el método ComprobarInt, controlabamos la excepción, pero en vez de lanzar la excepción haciamos un print con un mensaje de error, pero el programa continua con su ejecución.
 En el método ComprobarInt, cambiaremos la forma en la que se captura la excepción NumberFormatException y por tanto el programa pasa de este estado:
 ~~~~
 public int comprobarInt(String posibleInt) throws numNegativo {
