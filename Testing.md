@@ -1,7 +1,7 @@
 # Seleccion de casos de Prueba
 Para la selección de casos de Prueba nos hemos basado en la realización compartida que hemos hecho para el trabajo de teoría, por tanto hemos realizado una tabla con clases de equivalencia, Valores límite y conjetura de errores que hemos considerado que podrían dar error. 
 
-## Métodos Get y Set:
+## Método Set:
 
 | Parámetros de entrada | Clases de Equivalencia | Valores | Valores Límite | Conjetura de errores |
 | :---: | :---: | :---: | :---: | :---: |
