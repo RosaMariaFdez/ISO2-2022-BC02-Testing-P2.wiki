@@ -1,7 +1,9 @@
 Resultados iniciales: [Testing V.0.1.0](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/Testing/Testing_P2%20V.0.1.0)  
-[Informe HTML](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/blob/Testing/Testing_P2%20V.0.1.0/target/site/index.html)
-Resultados tras aplicar cambios: [Testing V.0.2.0](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/Testing/Testing_P2%20V.0.2.0)
-[Informe HTML](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/blob/Testing/Testing_P2%20V.0.2.0/target/site/index.html)
+* [Informe HTML](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/blob/Testing/Testing_P2%20V.0.1.0/target/site/index.html)  
+
+Resultados tras aplicar cambios: [Testing V.0.2.0](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/Testing/Testing_P2%20V.0.2.0)  
+* [Informe HTML](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/blob/Testing/Testing_P2%20V.0.2.0/target/site/index.html)  
+
 # Resultados Surefire
 ## Inicialmente
 ![image](https://user-images.githubusercontent.com/92224831/208721009-8fb6afa6-69bc-4dec-b331-4aa6b8acb47f.png)
