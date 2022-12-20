@@ -16,7 +16,7 @@ Para la selección de casos de Prueba nos hemos basado en la realización compar
 | Parámetros de entrada | Clases de Equivalencia | Valores | Valores Límite | Conjetura de errores |
 | :---: | :---: | :---: | :---: | :---: |
 | ComprobarLado() | (-∞, 0)[0,+∞)("a",..,"Z") | -5, 10, "b" | -1, 0, 1 | "~", 999999999999999999|
-| ComprobarAngulo() | (-∞, 0)[0, 360)[360, +∞)("a",..,"Z") | -5, 10, 400, "b" | -1, 0, 1, 359, 360, 361 | 180 |
+| ComprobarAngulo() | (-∞, 0)[0, 180)[180, 360)[360, +∞)("a",..,"Z") | -5, 10, 200, 400, "b" | -1, 0, 1, 179, 180, 181, 359, 360, 361 | "~", 999999999999999999 |
 | ComprobarInt() | (-∞, 0)[0,+∞)("a",..,"Z") | -5, 10, "b" | -1, 0, 1 | "~", 999999999999999999|
 
 # Test fallados
