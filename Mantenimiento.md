@@ -73,13 +73,13 @@ Finalmente con los resultados recogidos, se han aprobado los cambios 1, 3 y 4
 
 ## Prioridad asignada y responsabilidades
 
-Aclaración: Será más prioritario el cambio con mayor valor.
+Aclaración: Será más prioritario el cambio con mayor valor. 
 
-| Cambio | Prioridad | Realización | Aprobación | 
+| Cambio | Prioridad | Realización | Coordinador| 
 | :---: |  :---: | :---: |  :---: |
-| Cambio 1| 1 | Mohamed | Carlos |
+| Cambio 1| 2 | Mohamed | Carlos |
 | Cambio 2| XXX | XXX | XXX |
-| Cambio 3| 2 | Mohamed | Carlos |
+| Cambio 3| 1 | Mohamed | Carlos |
 | Cambio 4| 1 | Mohamed | Carlos |
 
 
@@ -117,8 +117,31 @@ Finalmente, sus nombres son los siguientes
 
 ![image](https://user-images.githubusercontent.com/92224831/208956533-d7bb6dbd-143a-42d9-b0d4-bb2adeaae684.png)
 
+## Realización del Mantenimiento
 
+Hemos partido de una rama llamada Mantenimiento, creada a partir de la rama master con el código inicial llamado Mantenimiento_P2
+A partir de ahí hemos creado ramas con las siguientes versiones implementando los cambios:
 
+|Cambio|Rama|Versión|
+|:--:|:--:|:--:|
+| Cambio 1 | [Cambio-1](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/Cambio-1) | Mantenimiento_P2 V.0.1.0 | 
+| Cambio 3 | [Cambio-3](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/Cambio-3) | Mantenimiento_P2 V.0.2.0 | 
+| Cambio 4 | [Cambio-4](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/Cambio-4) | Mantenimiento_P2 V.0.3.0 | 
+
+Finalmente tras la aplicación de los cambios, se ha hecho un pull request a la rama master.  
+Por tanto, la última versión del código y de los análisis la tenemos en [Mantenimiento_P2 V.0.3.0](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/master/Mantenimiento_P2%20V.0.3.0)
+
+Así ha quedado la realización de las ramas referente al mantenimiento, visto desde la pestaña [Insights/Network](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/network)
+
+![image](https://user-images.githubusercontent.com/92224831/208970344-5a881423-00e3-4bb5-9e33-aaa0f10045d1.png)
+
+## Informe de resultados
+
+El [informe de resultados final](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/blob/master/Mantenimiento_P2%20V.0.3.0/target/site/index.html) como bien vemos, nos indica que, salvo el Cambio 2 (que no fue aceptado), se han resuelto con éxito todos los cambios y por tanto, el Mantenimiento ha sido realizado con éxito.
+
+![image](https://user-images.githubusercontent.com/92224831/208970761-50d29d71-20b2-4cad-a7b4-75c8d1c00625.png)
+
+![image](https://user-images.githubusercontent.com/92224831/208970800-780d9b45-207d-4119-b607-6b28c528e04c.png)
 
 
 
