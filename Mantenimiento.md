@@ -139,6 +139,7 @@ Así ha quedado la realización de las ramas referente al mantenimiento, visto d
 
 El [informe de resultados final](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/blob/master/Mantenimiento_P2%20V.0.3.0/target/site/index.html) como bien vemos, nos indica que, salvo el Cambio 2 (que no fue aceptado), se han resuelto con éxito todos los cambios y por tanto, el Mantenimiento ha sido realizado con éxito.
 
+Finalmente se ha realizado una nueva release con los cambios producidos en Mantenimiento [Triángulo V.0.1.0]
 ![image](https://user-images.githubusercontent.com/92224831/208970761-50d29d71-20b2-4cad-a7b4-75c8d1c00625.png)
 
 ![image](https://user-images.githubusercontent.com/92224831/208970800-780d9b45-207d-4119-b607-6b28c528e04c.png)
