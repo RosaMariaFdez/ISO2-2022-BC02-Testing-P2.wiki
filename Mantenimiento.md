@@ -122,11 +122,11 @@ Finalmente, sus nombres son los siguientes
 Hemos partido de una rama llamada Mantenimiento, creada a partir de la rama master con el código inicial llamado Mantenimiento_P2
 A partir de ahí hemos creado ramas con las siguientes versiones implementando los cambios:
 
-|Cambio|Rama|Versión|
-|:--:|:--:|:--:|
-| Cambio 1 | [Cambio-1](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/Cambio-1) | Mantenimiento_P2 V.0.1.0 | 
-| Cambio 3 | [Cambio-3](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/Cambio-3) | Mantenimiento_P2 V.0.2.0 | 
-| Cambio 4 | [Cambio-4](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/Cambio-4) | Mantenimiento_P2 V.0.3.0 | 
+|Cambio|Rama|Issue|Versión|
+|:--:|:--:|:--:|:--:|
+| Cambio 1 | [Cambio-1](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/Cambio-1) |[Realización Cambio 1](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/issues/5) | Mantenimiento_P2 V.0.1.0 | 
+| Cambio 3 | [Cambio-3](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/Cambio-3) |[Realización Cambio 3](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/issues/6) | Mantenimiento_P2 V.0.2.0 | 
+| Cambio 4 | [Cambio-4](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/Cambio-4) | [Realización Cambio 4](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/issues/7) | Mantenimiento_P2 V.0.3.0 | 
 
 Finalmente tras la aplicación de los cambios, se ha hecho un pull request a la rama master.  
 Por tanto, la última versión del código y de los análisis la tenemos en [Mantenimiento_P2 V.0.3.0](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/tree/master/Mantenimiento_P2%20V.0.3.0)
