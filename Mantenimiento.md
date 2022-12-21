@@ -56,11 +56,13 @@ The class name ISO2_2022_BC02_Mantenimiento_P2.Mantenimiento_P2.segunAngulos doe
 Detectado por FindBugs. Los hemos juntado debido a su similitud. Este cambio supondrá un esfuerzo de 40 minutos. Serán encargados Carlos y Mohamed de dicho cambio.
 
 ## Registro de Aprobación de Cambios
-Se han abierto issues donde los intergrantes de la práctica, tanto los implementadores como los encargados de testing y mantenimiento, decidirán democraticamente la aprobación de los cambios explicados anteriormente. Para ello expresaran con un comentario su Conformidad o disconformidad
-[Cambio 1]()
-[Cambio 1]()
-[Cambio 1]()
-[Cambio 1]()
+Se han abierto issues donde los intergrantes de la práctica, tanto los implementadores como los encargados de testing y mantenimiento, decidirán democraticamente la aprobación de los cambios explicados anteriormente. Para ello expresaran con un comentario su Conformidad o disconformidad.
+[Cambio 1](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/issues/1)
+[Cambio 2](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/issues/2)
+[Cambio 3](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/issues/3)
+[Cambio 4](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/issues/4)
+
+Finalmente con los resultados recogidos, se han aprobado los cambios 1, 2 y 3
 
 
 
