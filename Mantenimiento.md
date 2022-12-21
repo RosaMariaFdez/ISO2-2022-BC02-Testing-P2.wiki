@@ -98,7 +98,7 @@ Por tanto, sustituiremos los operadores lógicos para que pueda alcanzarse, qued
 
 En cuanto a preventivo tendríamos los cambios 1, 2 y 4. Eran cambios que no afectan especialmente al programa, pero debíamos arreglar para aumentar la legibilidad del programa. 
 ### Cambio 1
-Debemos modificar la siguiente sentencia (Líneas 127 y 128)  
+Debemos eliminar los paréntesis innecesarios de la siguiente sentencia (Líneas 127 y 128)  
 ![image](https://user-images.githubusercontent.com/92224831/208953261-4f111ca1-5884-4eb8-a4f6-27a62b632abd.png)
 
 Tras la modificación obtenemos el siguiente resultado  
