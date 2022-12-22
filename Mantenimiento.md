@@ -135,18 +135,42 @@ Así ha quedado la realización de las ramas referente al mantenimiento, visto d
 
 ![image](https://user-images.githubusercontent.com/92224831/208970344-5a881423-00e3-4bb5-9e33-aaa0f10045d1.png)
 
-## Informe de resultados
+## Informe de la ejecución
 
-El [informe de resultados final](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/blob/master/Mantenimiento_P2%20V.0.3.0/target/site/index.html) como bien vemos, nos indica que, salvo el Cambio 2 (que no fue aceptado), se han resuelto con éxito todos los cambios y por tanto, el Mantenimiento ha sido realizado con éxito.
+### Resumen de la ejecución
+Se ha realizado el mantenimiento de la forma programada y llegando a un consenso entre los integrantes del proyecto, realizando los cambios 1, 3 y 4. Para cada uno de ellos se ha creado una rama a partir de la de mantenimiento y se ha hecho un pull request a la misma. Una vez finalizados todos los cambios y habiendo sido aprobados por el coordinador se ha realizado una pull request a la rama master donde se almacena el código.
+
+### Análisis PMD y FindBugs
+Los análisis de PMD y FindBugs, nos indica que, salvo el Cambio 2 (que no fue aceptado), se han resuelto con éxito todos los cambios y por tanto, el Mantenimiento ha sido realizado con éxito.
 
 Finalmente se ha realizado una nueva release con los cambios producidos en Mantenimiento [Triángulo V.0.1.0](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/releases/tag/Triangulo_V.0.1.0)
 ![image](https://user-images.githubusercontent.com/92224831/208970761-50d29d71-20b2-4cad-a7b4-75c8d1c00625.png)
 
 ![image](https://user-images.githubusercontent.com/92224831/208970800-780d9b45-207d-4119-b607-6b28c528e04c.png)
 
+### Comparativa Versión inicial y tras Mantenimiento
+Habiendo realizado todos los cambios, hemos realizado un nuevo informe de resultados
 
+* [Informe inicial](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/blob/master/Mantenimiento_P2/target/site/index.html)
 
+* [Informe tras resultados](https://github.com/RosaMariaFdez/ISO2-2022-BC02-Testing-P2/blob/master/Mantenimiento_P2%20V.0.3.0/target/site/index.html) 
 
+Nos aseguramos también de que los cambios realizados durante el mantenimiento no afecten al testing
 
+**Jacoco**
+
+![image](https://user-images.githubusercontent.com/92224831/209105565-829e7ca3-ede1-41a3-b76f-538d08ace819.png)
+
+![image](https://user-images.githubusercontent.com/92224831/209105667-48056163-5b3f-4ece-aa58-4e82a7fa3a7a.png)
+
+**Surefire**
+
+![image](https://user-images.githubusercontent.com/92224831/209106081-2fe3146a-0204-4d81-943c-c27336508817.png)
+
+![image](https://user-images.githubusercontent.com/92224831/209106131-03788e51-832c-4892-8df5-f3fa3f8ec29b.png)
+
+### Informe de calidad
+
+En cuanto a estándares de calidad, en este mantenimiento nos hemos centrado en la mejora de la legibilidad del código y de la corrección de defectos. Hemos realizado una documentación extensa con la metodología y el plan que llevaríamos a cabo y que hemos cumplido. Por último, hemos modificado el software para hacerlo más limpio y estructurado. 
 
 
