@@ -159,13 +159,21 @@ Nos aseguramos también de que los cambios realizados durante el mantenimiento n
 
 **Jacoco**
 
+**Original**
+
 ![image](https://user-images.githubusercontent.com/92224831/209105565-829e7ca3-ede1-41a3-b76f-538d08ace819.png)
+
+**Tras mantenimiento**
 
 ![image](https://user-images.githubusercontent.com/92224831/209105667-48056163-5b3f-4ece-aa58-4e82a7fa3a7a.png)
 
 **Surefire**
 
+**Original**
+
 ![image](https://user-images.githubusercontent.com/92224831/209106081-2fe3146a-0204-4d81-943c-c27336508817.png)
+
+**Tras mantenimiento**
 
 ![image](https://user-images.githubusercontent.com/92224831/209106131-03788e51-832c-4892-8df5-f3fa3f8ec29b.png)
 
